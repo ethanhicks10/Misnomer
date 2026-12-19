@@ -1,0 +1,1 @@
+{ "name": "misnomer-tests", "private": true, "scripts": { "test": "node game.test.js" }, "devDependencies": { "jsdom": "^24.0.0" } }

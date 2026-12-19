@@ -1,10 +1,28 @@
 # Misnomer
 
-Medical knowledge. Useless trivia. Questionable Latin.
+*Medical knowledge. Useless trivia. Questionable Latin.*
 
-A strange word appears. Is it a medication, a fungus, an anatomical structure, a parasite, a virus, a bacterium, a dinosaur, a spell, a pocket monster, or a mythological figure? Classify it for 1 point, then answer a bonus question for 1 more.
+A strange word appears. Is it a medication, a fungus, an anatomical structure, a parasite, a virus, a bacterium, a dinosaur, a Harry Potter spell, a Pokémon, or a mythological figure? Name the category for 1 point, then answer a bonus question for 1 more. About 70% of words are medical; the rest are curveballs.
 
-Static site, no build step: open `index.html` in a browser.
+## Play
+Static site, no build step. Open `index.html` in a browser, or serve the folder with any static host (GitHub Pages works).
+
+## Modes
+- **Daily Dose**: 10 words, scored out of 20, same deck for everyone each day (midnight UTC), always Standard difficulty. Resumable, with local streaks.
+- **Rapid Fire**: 30/60/90 seconds, classification only.
+- **Duel**: two players, identical words and bonus choices. Same device or a shareable `L2-…` challenge code.
+- **Team Battle**: 2 to 6 teams, pass-and-play, balanced but different decks.
+- **Free Play**: endless, untimed, no score.
+
+## Files
+- `bank.js`: the question bank. Main rows plus `ALT` rows that add extra bonus questions to a word. Only append rows; ids are row positions.
+- `game.js`: game engine and UI.
+- `style.css`, `index.html`: presentation.
+- `tools/check_bank.js`: validates the bank (`node tools/check_bank.js`).
+- `tests/`: end-to-end tests in jsdom (`cd tests && npm install && npm test`).
 
 ## Versions
-- `v1.0`: the original "What the Latin?!" prototype (160 questions), preserved exactly as playtested.
+- **v1.1 (Misnomer)**: renamed; bank grown from 160 to 535 words with 183 alternate bonus questions; repeat fixes; design polish. See `CHANGELOG.md`.
+- **v1.0 (What the Latin?!)**: the original ChatGPT-built prototype, preserved exactly on the `v1.0-baseline` branch and as the first commit on `main`.
+
+Educational trivia only, not clinical decision support.

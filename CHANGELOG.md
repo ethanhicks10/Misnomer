@@ -1,0 +1,23 @@
+# Changelog
+
+## v1.1 "Misnomer" (2026-12-19)
+**Content**
+- Bank grew from 160 to 535 words: 383 medical (≈60+ per medical category) and 152 nonmedical, so the pool matches the 70/30 round split.
+- 183 words now have a second bonus question. Repeat plays rotate through them.
+- Fact-check pass on the original 160. Fixed the Candida bonus, which gave away its own answer ("germ tube test" → "Germ tubes").
+- New curveballs designed to mislead: drugs that sound like pathogens (Fluconazole, Ivermectin, Oseltamivir), myth figures behind drug names (Atropos, Morpheus, Panacea, Hygieia), spells that sound clinical (Anapneo, Ferula, Furnunculus), and Pokémon like Toxapex and Reuniclus.
+
+**Fewer repeats**
+- Free Play and Rapid Fire remember seen words across sessions and serve unseen words first until a pool runs out.
+- Daily Dose won't repeat a word within 21 days (deterministic chain starting 2026-12-19).
+
+**Design and UX**
+- New Misnomer wordmark, serif display type, refined dark theme, keyboard hints, emoji score row on results, a urgent-clock pulse in the last 10 seconds of Rapid Fire.
+- Review screen shows the bonus question you actually got.
+- Code rewritten in readable form, plus a test suite and bank validator.
+
+**Compatibility**
+- Seeds bumped (`MIS-daily-v2`, `MIS-duel-v2`), challenge codes now start with `L2`. Old `L1` codes are rejected with a friendly message. Local saves use a new `misnomer-` prefix; your difficulty setting carries over.
+
+## v1.0 "What the Latin?!" (2026-12-18)
+Original prototype: 160 questions, five modes, 10 categories.
