@@ -12,7 +12,7 @@
 - Daily Dose won't repeat a word within 21 days (deterministic chain starting 2026-12-19).
 
 **Design and UX**
-- New Misnomer wordmark, serif display type, refined dark theme, keyboard hints, emoji score row on results, a urgent-clock pulse in the last 10 seconds of Rapid Fire.
+- New Misnomer wordmark, serif display type, refined dark theme, keyboard hints, emoji score row on results, an urgent-clock pulse in the last 10 seconds of Rapid Fire.
 - Review screen shows the bonus question you actually got.
 - Code rewritten in readable form, plus a test suite and bank validator.
 
