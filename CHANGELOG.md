@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.2 (2026-12-19) — first playtest fixes
+- Standard is easier, aimed at early medical students. New difficulty mix: Casual 55/30/12/3, Standard 35/40/18/7, Advanced 20/40/25/15 (the old Standard), Expert 5/20/35/40.
+- Removed category giveaways from prompts. Disease names were trimmed to their distinctive part (Crimean-Congo, Rift Valley, Japanese…, Yellow…, Eastern equine…, Molluscum, SARS…). Hepatitis viruses now appear by genus (Hepato…, Orthohepadna…, Hepaci…, Delta…, Hepe…), RSV as Orthopneumo…, HTLV-1 as Deltaretro…. Full names stay in the explanations. Mpox was replaced by Toscana.
+- Replaced seven harder "-saurus" dinosaurs, since the suffix gave them away: Kosmoceratops, Dreadnoughtus, Hypsilophodon, Minmi, Zuul, Suchomimus, Yutyrannus.
+- Duel codes made before this update may not produce the same deck.
+
 ## v1.1 "Misnomer" (2026-12-19)
 **Content**
 - Bank grew from 160 to 535 words: 383 medical (≈60+ per medical category) and 152 nonmedical, so the pool matches the 70/30 round split.

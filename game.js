@@ -2,7 +2,7 @@
 /* Misnomer game engine. Plain JavaScript, no build step.
    Rendering is string templates into #app; all clicks go through one delegated handler (data-action). */
 
-const APP_VERSION = '1.1';
+const APP_VERSION = '1.2';
 const $ = s => document.querySelector(s);
 const app = $('#app'), modal = $('#modal');
 
@@ -12,10 +12,10 @@ const CATS = [
 ];
 const isMedical = cat => cat < 6;
 const LEVELS = {
-  casual:   { label: 'Casual',   mix: [.50, .35, .10, .05], desc: 'More familiar terms and foundational trivia. Great for premeds and friends.' },
-  standard: { label: 'Standard', mix: [.20, .40, .25, .15], desc: 'The medical student sweet spot: familiar, tricky, and a few real curveballs.' },
-  advanced: { label: 'Advanced', mix: [.10, .20, .40, .30], desc: 'Less familiar names and deeper bonus questions.' },
-  expert:   { label: 'Expert',   mix: [.05, .10, .35, .50], desc: 'Lots of tricky names and more specialist-level bonus questions.' }
+  casual:   { label: 'Casual',   mix: [.55, .30, .12, .03], desc: 'Mostly familiar terms and foundational trivia. Great for premeds and friends.' },
+  standard: { label: 'Standard', mix: [.35, .40, .18, .07], desc: 'Early medical student level: mostly familiar words, some tricky ones, the odd curveball.' },
+  advanced: { label: 'Advanced', mix: [.20, .40, .25, .15], desc: 'Strong students: less familiar names and deeper bonus questions.' },
+  expert:   { label: 'Expert',   mix: [.05, .20, .35, .40], desc: 'Lots of obscure names and specialist-level bonus questions.' }
 };
 const LEVEL_KEYS = Object.keys(LEVELS);
 const MODES = { daily: 'Daily Dose', rapid: 'Rapid Fire', duel: 'Duel', team: 'Team Battle', free: 'Free Play' };

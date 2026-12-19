@@ -362,35 +362,35 @@ Dioctophyme renale|3|3|1|Which organ does it infect?|Kidney|Lung|Eye|Liver|The g
 Varicella-zoster|4|0|0|Reactivation causes which disease?|Shingles|Hand-foot-and-mouth disease|Roseola|Fifth disease|Varicella-zoster virus causes chickenpox and stays latent in dorsal root ganglia.
 Rubella|4|0|2|Which congenital findings are classic?|Cataracts, deafness and PDA|Chorioretinitis, hydrocephalus and scattered calcifications|Periventricular calcifications|Notched incisors and saddle nose|Rubella virus causes German measles; congenital infection causes the "blueberry muffin" baby.
 Mumps|4|0|1|Which complication is classic in postpubertal males?|Orchitis|Epididymal cysts|Prostatitis|Testicular torsion|Mumps virus causes parotitis and can cause aseptic meningitis.
-Hepatitis B|4|0|2|What is its genome?|Partially double-stranded DNA|Positive-sense RNA|Segmented double-stranded RNA|Negative-sense RNA|Hepatitis B virus replicates through an RNA intermediate using reverse transcriptase.
-Hepatitis C|4|0|2|Which family does it belong to?|Flaviviridae|Hepadnaviridae|Picornaviridae|Hepeviridae|Hepatitis C virus often causes chronic infection and is now curable with direct-acting antivirals.
+Orthohepadna…|4|2|2|What is its genome?|Partially double-stranded DNA|Positive-sense RNA|Segmented double-stranded RNA|Negative-sense RNA|Hepatitis B virus (genus Orthohepadnavirus) has a partially double-stranded DNA genome and replicates through an RNA intermediate using reverse transcriptase.
+Hepaci…|4|2|2|Which family does it belong to?|Flaviviridae|Hepadnaviridae|Picornaviridae|Hepeviridae|Hepatitis C virus (genus Hepacivirus) often causes chronic infection and is now curable with direct-acting antivirals.
 Rota…|4|0|2|What is its genome?|Segmented double-stranded RNA|Single-stranded DNA|Positive-sense RNA|Negative-sense RNA|Rotavirus was the leading cause of severe diarrhea in young children before vaccination.
 Rubeola|4|1|1|Which oral finding is pathognomonic?|Koplik spots|Forchheimer spots|Strawberry tongue|Oral hairy leukoplakia|Rubeola is the measles virus; a rare late complication is subacute sclerosing panencephalitis.
 Cytomegalo…|4|1|1|What inclusion is classic on histology?|Owl's eye inclusions|Negri bodies|Councilman bodies|Donovan bodies|Cytomegalovirus is the most common congenital viral infection and a key transplant pathogen.
 Papilloma…|4|1|2|Its E6 protein degrades which tumor suppressor?|p53|Rb|BRCA1|APC|Human papillomavirus types 16 and 18 cause most cervical cancers; E7 inactivates Rb.
 Rhino…|4|1|2|Which property sets it apart from related enteroviruses?|It is acid-labile|It has a DNA genome|It is enveloped|It is spread by mosquitoes|Rhinovirus causes the common cold and grows best at the cooler temperatures of the nose.
-Hepatitis A|4|1|0|How is it transmitted?|Fecal-oral route|Blood transfusion|Sexual contact only|Mosquito bites|Hepatitis A virus causes acute hepatitis and does not cause chronic infection.
+Hepato…|4|2|0|How is it transmitted?|Fecal-oral route|Blood transfusion|Sexual contact only|Mosquito bites|Hepatitis A virus (genus Hepatovirus) causes acute hepatitis and never causes chronic infection. Not an anatomy term.
 West Nile|4|1|1|Which animals are its main reservoir?|Birds|Bats|Rodents|Pigs|West Nile virus is spread by Culex mosquitoes and can cause encephalitis and flaccid paralysis.
-Yellow fever|4|1|2|Which liver histology finding is classic?|Councilman bodies|Negri bodies|Mallory bodies|Owl's eye inclusions|Yellow fever virus is spread by Aedes mosquitoes and causes jaundice and hemorrhage.
-Respiratory syncytial|4|1|1|Which infant illness does it commonly cause?|Bronchiolitis|Croup only|Epiglottitis|Pertussis|Respiratory syncytial virus can now be prevented in infants with nirsevimab or maternal vaccination.
+Yellow…|4|1|2|Which liver histology finding is classic?|Councilman bodies|Negri bodies|Mallory bodies|Owl's eye inclusions|Yellow fever virus is spread by Aedes mosquitoes and causes jaundice and hemorrhage.
+Orthopneumo…|4|2|1|Which infant illness does it commonly cause?|Bronchiolitis|Croup only|Epiglottitis|Pertussis|Respiratory syncytial virus (genus Orthopneumovirus) is the top cause of infant bronchiolitis and can now be prevented with nirsevimab or maternal vaccination.
 Polio…|4|1|1|Which cells does it destroy?|Anterior horn motor neurons|Schwann cells|Cerebellar Purkinje cells|Dorsal root ganglion neurons|Poliovirus causes asymmetric flaccid paralysis without sensory loss.
-SARS-CoV-2|4|1|1|Which receptor does it use to enter cells?|ACE2|CD4|CD21|Sialic acid|The cause of COVID-19 is a positive-sense RNA coronavirus.
-Hepatitis E|4|1|2|Which group is at highest risk of fulminant disease?|Pregnant women|Young children|Older men|Athletes|Hepatitis E virus spreads fecal-orally and is linked to undercooked pork in some regions.
-Molluscum contagiosum|4|1|1|What do its lesions look like?|Small umbilicated papules|Large painful vesicles|Target lesions|Silvery plaques|Molluscum contagiosum virus is a poxvirus common in children.
-Hepatitis D|4|2|1|What does it require to replicate?|Coinfection with hepatitis B|Coinfection with HIV|A mosquito vector|Coinfection with hepatitis C|Hepatitis D virus needs hepatitis B surface antigen for its envelope.
+SARS…|4|1|1|Which receptor does it use to enter cells?|ACE2|CD4|CD21|Sialic acid|SARS-CoV-2, the coronavirus that causes COVID-19, is a positive-sense RNA virus.
+Hepe…|4|3|2|Which group is at highest risk of fulminant disease?|Pregnant women|Young children|Older men|Athletes|Hepatitis E virus (family Hepeviridae) spreads fecal-orally and is linked to undercooked pork in some regions.
+Molluscum|4|1|1|What do its lesions look like?|Small umbilicated papules|Large painful vesicles|Target lesions|Silvery plaques|Molluscum contagiosum virus is a poxvirus that causes small umbilicated papules, common in children.
+Delta…|4|2|1|What does it require to replicate?|Coinfection with hepatitis B|Coinfection with HIV|A mosquito vector|Coinfection with hepatitis C|Hepatitis D virus (genus Deltavirus) needs hepatitis B surface antigen for its envelope.
 JC|4|2|2|Which disease does it cause in immunosuppressed patients?|Progressive multifocal leukoencephalopathy|Hemorrhagic cystitis|Kaposi sarcoma|Burkitt lymphoma|JC virus is a polyomavirus; natalizumab therapy raises PML risk.
 BK|4|2|2|Which patients are classically affected?|Kidney transplant recipients|Pregnant women|Neonates|People with cystic fibrosis|BK virus is a polyomavirus that causes nephropathy and hemorrhagic cystitis.
 Nipah|4|2|2|Which animals are its reservoir?|Fruit bats|Rodents|Mosquitoes|Ticks|Nipah virus causes severe encephalitis; outbreaks in Bangladesh are linked to raw date palm sap.
 Hendra|4|2|2|Which domestic animal usually passes it to humans?|Horses|Dogs|Pigs|Chickens|Hendra virus comes from fruit bats in Australia and is closely related to Nipah.
-Mpox|4|2|2|Which family does it belong to?|Poxviridae|Herpesviridae|Paramyxoviridae|Flaviviridae|Unlike smallpox, mpox characteristically causes prominent lymphadenopathy.
+Toscana|4|3|2|What transmits it?|Sand flies|Ticks|Bats|Fleas|Toscana virus is a sand fly-borne phlebovirus and a leading cause of summertime meningitis in Mediterranean countries.
 Vaccinia|4|2|1|What is it famous for?|Being used as the smallpox vaccine|Causing chickenpox|Causing cold sores|Causing mononucleosis|Vaccinia virus is the live poxvirus used in smallpox vaccines.
-Japanese encephalitis|4|2|2|Which animals act as amplifying hosts?|Pigs|Horses|Dogs|Cattle|Japanese encephalitis virus is a Culex-borne flavivirus in Asia, preventable by vaccination.
-Rift Valley fever|4|2|2|Which animals are most affected?|Livestock such as sheep and cattle|Bats|Birds|Rodents|Rift Valley fever virus causes abortion storms in livestock and hemorrhagic fever in some humans.
-Crimean-Congo hemorrhagic fever|4|2|1|What transmits it?|Ticks|Mosquitoes|Sand flies|Fleas|This virus is spread by Hyalomma ticks and contact with infected blood.
+Japanese…|4|2|2|Which animals act as amplifying hosts?|Pigs|Horses|Dogs|Cattle|Japanese encephalitis virus is a Culex-borne flavivirus in Asia, preventable by vaccination.
+Rift Valley|4|2|2|Which animals are most affected?|Livestock such as sheep and cattle|Bats|Birds|Rodents|Rift Valley fever virus causes abortion storms in livestock and hemorrhagic fever in some humans.
+Crimean-Congo|4|2|1|What transmits it?|Ticks|Mosquitoes|Sand flies|Fleas|Crimean-Congo hemorrhagic fever virus is spread by Hyalomma ticks and by contact with infected blood.
 Sin Nombre|4|2|2|Which rodent carries it?|Deer mouse|Norway rat|House mouse|Gray squirrel|Sin Nombre virus causes hantavirus pulmonary syndrome and was identified in the 1993 Four Corners outbreak.
-Eastern equine encephalitis|4|2|3|Which family does it belong to?|Togaviridae|Flaviviridae|Bunyaviridae|Rhabdoviridae|Eastern equine encephalitis virus is a mosquito-borne alphavirus with high mortality.
+Eastern equine…|4|2|3|Which family does it belong to?|Togaviridae|Flaviviridae|Bunyaviridae|Rhabdoviridae|Eastern equine encephalitis virus is a mosquito-borne alphavirus with high mortality.
 Metapneumo…|4|2|2|Which illness does it most resemble?|RSV-like bronchiolitis and respiratory infection|Hepatitis|Gastroenteritis|Meningitis|Human metapneumovirus belongs to the same family as RSV (Pneumoviridae).
-Human T-lymphotropic… type 1|4|2|2|Which malignancy is it linked to?|Adult T-cell leukemia/lymphoma|Burkitt lymphoma|Hairy cell leukemia|Kaposi sarcoma|HTLV-1 is a retrovirus that also causes tropical spastic paraparesis.
+Deltaretro…|4|3|2|Which malignancy is it linked to?|Adult T-cell leukemia/lymphoma|Burkitt lymphoma|Hairy cell leukemia|Kaposi sarcoma|Human T-lymphotropic virus type 1 (HTLV-1, genus Deltaretrovirus) causes adult T-cell leukemia/lymphoma and tropical spastic paraparesis.
 Machupo|4|3|3|Which disease does it cause?|Bolivian hemorrhagic fever|Argentine hemorrhagic fever|Lassa fever|Dengue fever|Machupo virus is an arenavirus carried by rodents.
 Junin|4|3|3|Which disease does it cause?|Argentine hemorrhagic fever|Bolivian hemorrhagic fever|Venezuelan equine encephalitis|Yellow fever|Junin virus is an arenavirus carried by rodents in the Argentine pampas.
 Powassan|4|3|2|What transmits it?|Ticks|Mosquitoes|Sand flies|Bats|Powassan virus is a tick-borne flavivirus that can cause encephalitis in North America.
@@ -463,17 +463,17 @@ Carnotaurus|6|1|1|What distinctive features did its head have?|Two horns above t
 Compsognathus|6|1|1|What was it known for?|Its very small size|Its enormous neck|Its armor plating|Its gigantic claws|Compsognathus was about the size of a turkey and hunted small lizards.
 Therizinosaurus|6|2|2|What made it so distinctive?|Enormous claws on its hands|A tail club|A tall back sail|A long tubular crest|Despite claws that may have exceeded half a meter, it was likely a plant eater.
 Maiasaura|6|2|2|What does its name mean?|Good mother lizard|Terrible claw|Thunder lizard|Roof lizard|Nesting grounds of this hadrosaur suggest that parents cared for their young.
-Styracosaurus|6|2|1|What decorated its frill?|Long spikes|Feathers only|Bony plates like Stegosaurus|Nothing; it had no frill|This ceratopsian had a large nose horn and spikes radiating from its frill.
-Giganotosaurus|6|2|2|On which continent did it live?|South America|Asia|Europe|Australia|One of the largest known meat-eating dinosaurs, it rivaled Tyrannosaurus in length.
-Psittacosaurus|6|2|2|What kind of mouth did it have?|A parrot-like beak|A duck-like bill|A long crocodile-like snout|A toothless sucker|An early ceratopsian; some fossils even preserve bristles on its tail.
+Kosmoceratops|6|2|2|What decorated its head?|About 15 horns and hornlets|A single tall spike|Long feathers|A hollow tubular crest|Discovered in Utah in 2010, this ceratopsian is often called the most ornate-headed dinosaur known.
+Dreadnoughtus|6|2|2|What kind of dinosaur was it?|A giant long-necked sauropod|A small feathered raptor|An armored ankylosaur|A duck-billed hadrosaur|Found in Argentina, it is one of the most complete giant sauropods known. Its name means "fears nothing."
+Hypsilophodon|6|2|2|What kind of dinosaur was it?|A small, fast-running plant eater|A giant predator|A long-necked sauropod|A heavily armored dinosaur|An Early Cretaceous ornithopod from England's Isle of Wight, once wrongly imagined as a tree climber.
 Utahraptor|6|2|2|What is notable about its size?|It was the largest known dromaeosaurid (raptor)|It was the smallest dinosaur ever found|It was the largest sauropod|It was the only flying dinosaur|Utahraptor could reach about 6 meters long and bore a large sickle claw on each foot.
 Troodon|6|2|3|What feature is it known for?|A large brain relative to its body size|A tail club|Three horns|A sail on its back|This small Late Cretaceous troodontid had large forward-facing eyes.
 Herrerasaurus|6|3|2|During which period did it live?|Late Triassic|Late Jurassic|Early Cretaceous|Late Cretaceous|Herrerasaurus of Argentina is one of the earliest known dinosaurs.
 Eoraptor|6|3|2|What is significant about it?|It is one of the earliest known dinosaurs|It was the largest dinosaur|It was a flying reptile|It survived the mass extinction|This small Triassic dinosaur from Argentina lived about 230 million years ago.
-Pachyrhinosaurus|6|3|3|What did it have on its nose instead of a horn?|A thick, flat bony boss|A long horn|A crest|A feathered tuft|This ceratopsian lived in herds in what is now Alaska and Alberta.
-Kentrosaurus|6|3|3|Which dinosaur was it most closely related to?|Stegosaurus|Triceratops|Velociraptor|Brachiosaurus|This African stegosaur had plates on its front half and long spikes on its back half.
-Amargasaurus|6|3|2|What distinctive feature ran along its neck?|A double row of long spines|Feathers|Bony plates|A single crest|A relatively small sauropod from Argentina with dramatic neck spines.
-Sinosauropteryx|6|3|2|Why is it historically important?|It was the first non-avian dinosaur found with feathers|It was the first dinosaur egg found|It was the first dinosaur named|It was the largest predator|Its fossil even preserves the color pattern of a banded reddish tail.
+Minmi|6|3|2|Which group did it belong to?|Ankylosaurs (armored dinosaurs)|Theropods|Sauropods|Ceratopsians|An armored dinosaur from Australia with one of the shortest dinosaur names.
+Zuul|6|3|2|Where does its name come from?|A monster in the movie Ghostbusters|A Norse god|A Mongolian king|The sound of its tail strike|Zuul crurivastator, the "destroyer of shins," was an ankylosaurid with a spiked tail club.
+Suchomimus|6|3|2|What does its name mean?|Crocodile mimic|Bird mimic|Egg thief|Terrible claw|A long-snouted spinosaurid from Niger that likely hunted fish.
+Yutyrannus|6|3|2|What is remarkable about it?|It was a large tyrannosaur relative with feathers|It was the smallest dinosaur|It could fly|It lived in the ocean|From China, it is the largest known dinosaur with direct evidence of feathers.
 Euoplocephalus|6|3|2|Which group did it belong to?|Ankylosaurs|Sauropods|Ceratopsians|Theropods|A heavily armored dinosaur with a bony tail club, even with armored eyelids.
 Wingardium Leviosa|7|0|0|What does the spell do?|Levitates an object|Unlocks a door|Repairs glass|Creates fire|The Levitation Charm, famously pronounced "Levi-O-sa, not Levio-SA."
 Stupefy|7|0|0|What does the spell do?|Stuns the target|Disarms the target|Makes the target dance|Turns the target into stone|The Stunning Spell knocks a target unconscious.
@@ -715,7 +715,7 @@ Tamoxifen|3|Long-term use increases the risk of which cancer?|Endometrial cancer
 Mycobacterium tuberculosis|2|What is a calcified primary lung lesion plus a hilar node called?|Ghon complex|Simon focus|Rasmussen aneurysm|Kerley lines
 Streptococcus pyogenes|2|Which test detects its prior infection?|Anti-streptolysin O (ASO) titer|Coagulase|Optochin|CAMP test
 Varicella-zoster|1|Where does it stay latent?|Dorsal root ganglia|Bone marrow|Liver|Kidneys
-Hepatitis B|2|Which result alone indicates vaccination, not infection?|Anti-HBs positive|HBsAg positive|Anti-HBc IgM positive|HBeAg positive
+Orthohepadna…|2|Which result alone indicates vaccination, not infection?|Anti-HBs positive|HBsAg positive|Anti-HBc IgM positive|HBeAg positive
 Rubeola|3|Which rare late brain complication can follow it?|Subacute sclerosing panencephalitis|Progressive multifocal leukoencephalopathy|Creutzfeldt-Jakob disease|Guillain-Barré syndrome
 Cytomegalo…|2|Which brain finding is classic in congenital infection?|Periventricular calcifications|Ring-enhancing lesions|Cerebellar atrophy|Hydatid cysts
 Biceps brachii|1|Besides elbow flexion, what is its major action?|Forearm supination|Forearm pronation|Wrist extension|Shoulder internal rotation
