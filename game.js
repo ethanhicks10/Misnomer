@@ -2,7 +2,7 @@
 /* Misnomer game engine. Plain JavaScript, no build step.
    Rendering is string templates into #app; all clicks go through one delegated handler (data-action). */
 
-const APP_VERSION = '1.2';
+const APP_VERSION = '1.3';
 const $ = s => document.querySelector(s);
 const app = $('#app'), modal = $('#modal');
 

@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.3 (2026-12-26)
+- Dropped the trailing "…" from virus prompts (Adeno, Rota, Parvo B19, Cytomegalo, Hepato and others). Only viruses had dots, so the dots gave the category away. Full names stay in the explanations.
+- Replaced five prompts that didn't make sense without the dots: Yellow, Japanese, Eastern equine, Delta and Hepe became Usutu, Bourbon, Heartland, Bundibugyo and Guanarito.
+
 ## v1.2 (2026-12-19) — first playtest fixes
 - Standard is easier, aimed at early medical students. New difficulty mix: Casual 55/30/12/3, Standard 35/40/18/7, Advanced 20/40/25/15 (the old Standard), Expert 5/20/35/40.
 - Removed category giveaways from prompts. Disease names were trimmed to their distinctive part (Crimean-Congo, Rift Valley, Japanese…, Yellow…, Eastern equine…, Molluscum, SARS…). Hepatitis viruses now appear by genus (Hepato…, Orthohepadna…, Hepaci…, Delta…, Hepe…), RSV as Orthopneumo…, HTLV-1 as Deltaretro…. Full names stay in the explanations. Mpox was replaced by Toscana.

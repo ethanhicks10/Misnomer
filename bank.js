@@ -75,10 +75,10 @@ Ebola|4|0|1|What is its genome type?|Negative-sense single-stranded RNA|Double-s
 Herpes simplex|4|0|1|Where does HSV establish lifelong latency?|Sensory ganglia|Bone marrow stroma|Hepatocytes|Renal glomeruli|HSV establishes latency in sensory neurons.
 Rabies|4|0|1|What classic cytoplasmic inclusion is associated with it?|Negri bodies|Councilman bodies|Mallory bodies|Howell-Jolly bodies|Rabies is associated with Negri bodies in neurons.
 Coxsackie|4|1|1|Which syndrome is classically associated with group A?|Hand-foot-and-mouth disease|Infectious mononucleosis|Roseola|Slapped cheek rash|Coxsackie A viruses are common causes of hand-foot-and-mouth disease.
-Adeno…|4|1|1|Which genome type does the full-name agent possess?|Double-stranded DNA|Double-stranded RNA|Negative-sense RNA|Single-stranded DNA|Adenovirus is a nonenveloped double-stranded DNA virus.
+Adeno|4|1|1|Which genome type does the full-name agent possess?|Double-stranded DNA|Double-stranded RNA|Negative-sense RNA|Single-stranded DNA|Adenovirus is a nonenveloped double-stranded DNA virus.
 Epstein-Barr|4|1|2|Which receptor is used to enter B cells?|CD21|CD4|CD8|CD28|Epstein-Barr virus binds CD21 on B cells and is associated with infectious mononucleosis.
 Norwalk|4|1|1|Which syndrome is it most associated with?|Acute gastroenteritis|Viral encephalitis|Congenital cataracts|Hepatitis|Norwalk virus, a norovirus, is a common cause of acute gastroenteritis.
-Parvo… B19|4|2|2|Which cell population is preferentially infected?|Erythroid precursor cells|Motor neurons|Hepatocytes|CD4 T cells|Parvovirus B19 targets erythroid precursors and can cause transient aplastic crisis.
+Parvo B19|4|2|2|Which cell population is preferentially infected?|Erythroid precursor cells|Motor neurons|Hepatocytes|CD4 T cells|Parvovirus B19 targets erythroid precursors and can cause transient aplastic crisis.
 Zika|4|2|1|Which mosquito genus commonly transmits it?|Aedes|Anopheles|Culex|Simulium|Zika virus is commonly transmitted by Aedes mosquitoes and is associated with congenital abnormalities.
 Marburg|4|2|3|Which family does the agent belong to?|Filoviridae|Herpesviridae|Flaviviridae|Adenoviridae|Marburg virus is a filovirus associated with viral hemorrhagic fever.
 Dengue|4|2|2|What mosquito genus is the principal vector?|Aedes|Anopheles|Culex|Glossina|Dengue virus is a flavivirus spread primarily by Aedes mosquitoes.
@@ -362,35 +362,35 @@ Dioctophyme renale|3|3|1|Which organ does it infect?|Kidney|Lung|Eye|Liver|The g
 Varicella-zoster|4|0|0|Reactivation causes which disease?|Shingles|Hand-foot-and-mouth disease|Roseola|Fifth disease|Varicella-zoster virus causes chickenpox and stays latent in dorsal root ganglia.
 Rubella|4|0|2|Which congenital findings are classic?|Cataracts, deafness and PDA|Chorioretinitis, hydrocephalus and scattered calcifications|Periventricular calcifications|Notched incisors and saddle nose|Rubella virus causes German measles; congenital infection causes the "blueberry muffin" baby.
 Mumps|4|0|1|Which complication is classic in postpubertal males?|Orchitis|Epididymal cysts|Prostatitis|Testicular torsion|Mumps virus causes parotitis and can cause aseptic meningitis.
-Orthohepadna…|4|2|2|What is its genome?|Partially double-stranded DNA|Positive-sense RNA|Segmented double-stranded RNA|Negative-sense RNA|Hepatitis B virus (genus Orthohepadnavirus) has a partially double-stranded DNA genome and replicates through an RNA intermediate using reverse transcriptase.
-Hepaci…|4|2|2|Which family does it belong to?|Flaviviridae|Hepadnaviridae|Picornaviridae|Hepeviridae|Hepatitis C virus (genus Hepacivirus) often causes chronic infection and is now curable with direct-acting antivirals.
-Rota…|4|0|2|What is its genome?|Segmented double-stranded RNA|Single-stranded DNA|Positive-sense RNA|Negative-sense RNA|Rotavirus was the leading cause of severe diarrhea in young children before vaccination.
+Orthohepadna|4|2|2|What is its genome?|Partially double-stranded DNA|Positive-sense RNA|Segmented double-stranded RNA|Negative-sense RNA|Hepatitis B virus (genus Orthohepadnavirus) has a partially double-stranded DNA genome and replicates through an RNA intermediate using reverse transcriptase.
+Hepaci|4|2|2|Which family does it belong to?|Flaviviridae|Hepadnaviridae|Picornaviridae|Hepeviridae|Hepatitis C virus (genus Hepacivirus) often causes chronic infection and is now curable with direct-acting antivirals.
+Rota|4|0|2|What is its genome?|Segmented double-stranded RNA|Single-stranded DNA|Positive-sense RNA|Negative-sense RNA|Rotavirus was the leading cause of severe diarrhea in young children before vaccination.
 Rubeola|4|1|1|Which oral finding is pathognomonic?|Koplik spots|Forchheimer spots|Strawberry tongue|Oral hairy leukoplakia|Rubeola is the measles virus; a rare late complication is subacute sclerosing panencephalitis.
-Cytomegalo…|4|1|1|What inclusion is classic on histology?|Owl's eye inclusions|Negri bodies|Councilman bodies|Donovan bodies|Cytomegalovirus is the most common congenital viral infection and a key transplant pathogen.
-Papilloma…|4|1|2|Its E6 protein degrades which tumor suppressor?|p53|Rb|BRCA1|APC|Human papillomavirus types 16 and 18 cause most cervical cancers; E7 inactivates Rb.
-Rhino…|4|1|2|Which property sets it apart from related enteroviruses?|It is acid-labile|It has a DNA genome|It is enveloped|It is spread by mosquitoes|Rhinovirus causes the common cold and grows best at the cooler temperatures of the nose.
-Hepato…|4|2|0|How is it transmitted?|Fecal-oral route|Blood transfusion|Sexual contact only|Mosquito bites|Hepatitis A virus (genus Hepatovirus) causes acute hepatitis and never causes chronic infection. Not an anatomy term.
+Cytomegalo|4|1|1|What inclusion is classic on histology?|Owl's eye inclusions|Negri bodies|Councilman bodies|Donovan bodies|Cytomegalovirus is the most common congenital viral infection and a key transplant pathogen.
+Papilloma|4|1|2|Its E6 protein degrades which tumor suppressor?|p53|Rb|BRCA1|APC|Human papillomavirus types 16 and 18 cause most cervical cancers; E7 inactivates Rb.
+Rhino|4|1|2|Which property sets it apart from related enteroviruses?|It is acid-labile|It has a DNA genome|It is enveloped|It is spread by mosquitoes|Rhinovirus causes the common cold and grows best at the cooler temperatures of the nose.
+Hepato|4|2|0|How is it transmitted?|Fecal-oral route|Blood transfusion|Sexual contact only|Mosquito bites|Hepatitis A virus (genus Hepatovirus) causes acute hepatitis and never causes chronic infection. Not an anatomy term.
 West Nile|4|1|1|Which animals are its main reservoir?|Birds|Bats|Rodents|Pigs|West Nile virus is spread by Culex mosquitoes and can cause encephalitis and flaccid paralysis.
-Yellow…|4|1|2|Which liver histology finding is classic?|Councilman bodies|Negri bodies|Mallory bodies|Owl's eye inclusions|Yellow fever virus is spread by Aedes mosquitoes and causes jaundice and hemorrhage.
-Orthopneumo…|4|2|1|Which infant illness does it commonly cause?|Bronchiolitis|Croup only|Epiglottitis|Pertussis|Respiratory syncytial virus (genus Orthopneumovirus) is the top cause of infant bronchiolitis and can now be prevented with nirsevimab or maternal vaccination.
-Polio…|4|1|1|Which cells does it destroy?|Anterior horn motor neurons|Schwann cells|Cerebellar Purkinje cells|Dorsal root ganglion neurons|Poliovirus causes asymmetric flaccid paralysis without sensory loss.
-SARS…|4|1|1|Which receptor does it use to enter cells?|ACE2|CD4|CD21|Sialic acid|SARS-CoV-2, the coronavirus that causes COVID-19, is a positive-sense RNA virus.
-Hepe…|4|3|2|Which group is at highest risk of fulminant disease?|Pregnant women|Young children|Older men|Athletes|Hepatitis E virus (family Hepeviridae) spreads fecal-orally and is linked to undercooked pork in some regions.
+Usutu|4|3|2|Which animals are hit hardest by its outbreaks?|Wild birds such as blackbirds|Pigs|Horses|Cattle|Usutu virus is a Culex-borne flavivirus from Africa that has caused mass blackbird die-offs in Europe.
+Orthopneumo|4|2|1|Which infant illness does it commonly cause?|Bronchiolitis|Croup only|Epiglottitis|Pertussis|Respiratory syncytial virus (genus Orthopneumovirus) is the top cause of infant bronchiolitis and can now be prevented with nirsevimab or maternal vaccination.
+Polio|4|1|1|Which cells does it destroy?|Anterior horn motor neurons|Schwann cells|Cerebellar Purkinje cells|Dorsal root ganglion neurons|Poliovirus causes asymmetric flaccid paralysis without sensory loss.
+SARS|4|1|1|Which receptor does it use to enter cells?|ACE2|CD4|CD21|Sialic acid|SARS-CoV-2, the coronavirus that causes COVID-19, is a positive-sense RNA virus.
+Guanarito|4|3|3|Which disease does it cause?|Venezuelan hemorrhagic fever|Argentine hemorrhagic fever|Lassa fever|Yellow fever|Guanarito virus is a rodent-borne arenavirus.
 Molluscum|4|1|1|What do its lesions look like?|Small umbilicated papules|Large painful vesicles|Target lesions|Silvery plaques|Molluscum contagiosum virus is a poxvirus that causes small umbilicated papules, common in children.
-Delta…|4|2|1|What does it require to replicate?|Coinfection with hepatitis B|Coinfection with HIV|A mosquito vector|Coinfection with hepatitis C|Hepatitis D virus (genus Deltavirus) needs hepatitis B surface antigen for its envelope.
+Bundibugyo|4|2|2|Which group of viruses does it belong to?|Ebolaviruses|Hantaviruses|Arenaviruses|Poxviruses|Bundibugyo virus is one of the ebolaviruses that cause Ebola disease, named for a district in Uganda.
 JC|4|2|2|Which disease does it cause in immunosuppressed patients?|Progressive multifocal leukoencephalopathy|Hemorrhagic cystitis|Kaposi sarcoma|Burkitt lymphoma|JC virus is a polyomavirus; natalizumab therapy raises PML risk.
 BK|4|2|2|Which patients are classically affected?|Kidney transplant recipients|Pregnant women|Neonates|People with cystic fibrosis|BK virus is a polyomavirus that causes nephropathy and hemorrhagic cystitis.
 Nipah|4|2|2|Which animals are its reservoir?|Fruit bats|Rodents|Mosquitoes|Ticks|Nipah virus causes severe encephalitis; outbreaks in Bangladesh are linked to raw date palm sap.
 Hendra|4|2|2|Which domestic animal usually passes it to humans?|Horses|Dogs|Pigs|Chickens|Hendra virus comes from fruit bats in Australia and is closely related to Nipah.
 Toscana|4|3|2|What transmits it?|Sand flies|Ticks|Bats|Fleas|Toscana virus is a sand fly-borne phlebovirus and a leading cause of summertime meningitis in Mediterranean countries.
 Vaccinia|4|2|1|What is it famous for?|Being used as the smallpox vaccine|Causing chickenpox|Causing cold sores|Causing mononucleosis|Vaccinia virus is the live poxvirus used in smallpox vaccines.
-Japanese…|4|2|2|Which animals act as amplifying hosts?|Pigs|Horses|Dogs|Cattle|Japanese encephalitis virus is a Culex-borne flavivirus in Asia, preventable by vaccination.
+Bourbon|4|3|2|What transmits it?|Ticks|Mosquitoes|Bats|Sand flies|Bourbon virus is a tick-borne thogotovirus first identified in Bourbon County, Kansas, in 2014. Nothing to do with whiskey.
 Rift Valley|4|2|2|Which animals are most affected?|Livestock such as sheep and cattle|Bats|Birds|Rodents|Rift Valley fever virus causes abortion storms in livestock and hemorrhagic fever in some humans.
 Crimean-Congo|4|2|1|What transmits it?|Ticks|Mosquitoes|Sand flies|Fleas|Crimean-Congo hemorrhagic fever virus is spread by Hyalomma ticks and by contact with infected blood.
 Sin Nombre|4|2|2|Which rodent carries it?|Deer mouse|Norway rat|House mouse|Gray squirrel|Sin Nombre virus causes hantavirus pulmonary syndrome and was identified in the 1993 Four Corners outbreak.
-Eastern equine…|4|2|3|Which family does it belong to?|Togaviridae|Flaviviridae|Bunyaviridae|Rhabdoviridae|Eastern equine encephalitis virus is a mosquito-borne alphavirus with high mortality.
-Metapneumo…|4|2|2|Which illness does it most resemble?|RSV-like bronchiolitis and respiratory infection|Hepatitis|Gastroenteritis|Meningitis|Human metapneumovirus belongs to the same family as RSV (Pneumoviridae).
-Deltaretro…|4|3|2|Which malignancy is it linked to?|Adult T-cell leukemia/lymphoma|Burkitt lymphoma|Hairy cell leukemia|Kaposi sarcoma|Human T-lymphotropic virus type 1 (HTLV-1, genus Deltaretrovirus) causes adult T-cell leukemia/lymphoma and tropical spastic paraparesis.
+Heartland|4|2|2|Which tick is thought to transmit it?|Lone star tick|Deer tick (Ixodes)|Hyalomma tick|Brown dog tick|Heartland virus causes fever with low platelet and white cell counts in the central and southern United States.
+Metapneumo|4|2|2|Which illness does it most resemble?|RSV-like bronchiolitis and respiratory infection|Hepatitis|Gastroenteritis|Meningitis|Human metapneumovirus belongs to the same family as RSV (Pneumoviridae).
+Deltaretro|4|3|2|Which malignancy is it linked to?|Adult T-cell leukemia/lymphoma|Burkitt lymphoma|Hairy cell leukemia|Kaposi sarcoma|Human T-lymphotropic virus type 1 (HTLV-1, genus Deltaretrovirus) causes adult T-cell leukemia/lymphoma and tropical spastic paraparesis.
 Machupo|4|3|3|Which disease does it cause?|Bolivian hemorrhagic fever|Argentine hemorrhagic fever|Lassa fever|Dengue fever|Machupo virus is an arenavirus carried by rodents.
 Junin|4|3|3|Which disease does it cause?|Argentine hemorrhagic fever|Bolivian hemorrhagic fever|Venezuelan equine encephalitis|Yellow fever|Junin virus is an arenavirus carried by rodents in the Argentine pampas.
 Powassan|4|3|2|What transmits it?|Ticks|Mosquitoes|Sand flies|Bats|Powassan virus is a tick-borne flavivirus that can cause encephalitis in North America.
@@ -612,10 +612,10 @@ Ebola|1|Which family does it belong to?|Filoviridae|Arenaviridae|Flaviviridae|He
 Herpes simplex|2|Which brain lobe does HSV encephalitis classically affect?|Temporal|Occipital|Frontal|Cerebellum
 Rabies|1|Which animal is the most common source in the United States?|Bats|Cats|Horses|Cattle
 Coxsackie|2|Which heart condition can group B cause?|Myocarditis|Aortic stenosis|Endocarditis|Rheumatic heart disease
-Adeno…|2|Which eye infection does it commonly cause?|Conjunctivitis|Retinitis|Optic neuritis|Uveitis
+Adeno|2|Which eye infection does it commonly cause?|Conjunctivitis|Retinitis|Optic neuritis|Uveitis
 Epstein-Barr|1|Which disease is it best known for causing?|Infectious mononucleosis|Shingles|Hand-foot-and-mouth disease|Fifth disease
 Norwalk|1|Where do outbreaks classically happen?|Cruise ships|Hospitals only|Deserts|High-altitude camps
-Parvo… B19|1|What childhood rash does it cause?|Slapped cheek rash (fifth disease)|Koplik spots|Roseola|Hand-foot-and-mouth rash
+Parvo B19|1|What childhood rash does it cause?|Slapped cheek rash (fifth disease)|Koplik spots|Roseola|Hand-foot-and-mouth rash
 Zika|2|Which birth defect is it linked to?|Microcephaly|Spina bifida|Cleft palate|Clubfoot
 Marburg|2|What is its natural reservoir?|Fruit bats|Mosquitoes|Ticks|Rodents
 Dengue|2|Why is a second infection with a different serotype dangerous?|Antibody-dependent enhancement|Antigenic shift|Latency in neurons|It becomes airborne
@@ -715,9 +715,9 @@ Tamoxifen|3|Long-term use increases the risk of which cancer?|Endometrial cancer
 Mycobacterium tuberculosis|2|What is a calcified primary lung lesion plus a hilar node called?|Ghon complex|Simon focus|Rasmussen aneurysm|Kerley lines
 Streptococcus pyogenes|2|Which test detects its prior infection?|Anti-streptolysin O (ASO) titer|Coagulase|Optochin|CAMP test
 Varicella-zoster|1|Where does it stay latent?|Dorsal root ganglia|Bone marrow|Liver|Kidneys
-Orthohepadna…|2|Which result alone indicates vaccination, not infection?|Anti-HBs positive|HBsAg positive|Anti-HBc IgM positive|HBeAg positive
+Orthohepadna|2|Which result alone indicates vaccination, not infection?|Anti-HBs positive|HBsAg positive|Anti-HBc IgM positive|HBeAg positive
 Rubeola|3|Which rare late brain complication can follow it?|Subacute sclerosing panencephalitis|Progressive multifocal leukoencephalopathy|Creutzfeldt-Jakob disease|Guillain-Barré syndrome
-Cytomegalo…|2|Which brain finding is classic in congenital infection?|Periventricular calcifications|Ring-enhancing lesions|Cerebellar atrophy|Hydatid cysts
+Cytomegalo|2|Which brain finding is classic in congenital infection?|Periventricular calcifications|Ring-enhancing lesions|Cerebellar atrophy|Hydatid cysts
 Biceps brachii|1|Besides elbow flexion, what is its major action?|Forearm supination|Forearm pronation|Wrist extension|Shoulder internal rotation
 Gastrocnemius|1|Which nerve innervates it?|Tibial|Common fibular|Femoral|Obturator
 Scaphoid|2|Why are its fractures concerning?|Risk of avascular necrosis|Risk of radial artery rupture|Risk of compartment syndrome of the arm|Risk of fat embolism
