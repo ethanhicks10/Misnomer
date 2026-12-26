@@ -7,7 +7,7 @@ A strange word appears. Is it a medication, a fungus, an anatomical structure, a
 ## Play
 Static site, no build step. Open `index.html` in a browser, or serve the folder with any static host (GitHub Pages works).
 
-Once GitHub Pages is on, it lives at https://ethanhicks10.github.io/misnomer/. Add that page to a phone home screen and it opens full screen like an app, and works offline after the first visit.
+Once GitHub Pages is on, it lives at https://ethanhicks10.github.io/Misnomer/. Add that page to a phone home screen and it opens full screen like an app, and works offline after the first visit.
 
 ## Modes
 - **Daily Dose**: 10 words, scored out of 20, same deck for everyone each day (midnight UTC), always Standard difficulty. Resumable, with local streaks.
