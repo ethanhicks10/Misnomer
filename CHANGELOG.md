@@ -1,5 +1,8 @@
 # Changelog
 
+## Home screen app (2026-12-26)
+- App icon, full-screen launch from a phone home screen, and offline play. No change to the game, words or challenge codes, so the version stays v1.3.
+
 ## v1.3 (2026-12-26)
 - Dropped the trailing "…" from virus prompts (Adeno, Rota, Parvo B19, Cytomegalo, Hepato and others). Only viruses had dots, so the dots gave the category away. Full names stay in the explanations.
 - Replaced five prompts that didn't make sense without the dots: Yellow, Japanese, Eastern equine, Delta and Hepe became Usutu, Bourbon, Heartland, Bundibugyo and Guanarito.

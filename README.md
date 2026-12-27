@@ -7,6 +7,8 @@ A strange word appears. Is it a medication, a fungus, an anatomical structure, a
 ## Play
 Static site, no build step. Open `index.html` in a browser, or serve the folder with any static host (GitHub Pages works).
 
+Once GitHub Pages is on, it lives at https://ethanhicks10.github.io/Misnomer/. Add that page to a phone home screen and it opens full screen like an app, and works offline after the first visit.
+
 ## Modes
 - **Daily Dose**: 10 words, scored out of 20, same deck for everyone each day (midnight UTC), always Standard difficulty. Resumable, with local streaks.
 - **Rapid Fire**: 30/60/90 seconds, classification only.
@@ -18,6 +20,7 @@ Static site, no build step. Open `index.html` in a browser, or serve the folder 
 - `bank.js`: the question bank. Main rows plus `ALT` rows that add extra bonus questions to a word. Only append rows; ids are row positions.
 - `game.js`: game engine and UI.
 - `style.css`, `index.html`: presentation.
+- `manifest.webmanifest`, `icons/`, `sw.js`: home screen name and icon, and offline support.
 - `tools/check_bank.js`: validates the bank (`node tools/check_bank.js`).
 - `tests/`: end-to-end tests in jsdom (`cd tests && npm install && npm test`).
 
